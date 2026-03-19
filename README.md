@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GADA951110MTCRZN09
+GADA951110MTCRZN09
